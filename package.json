@@ -1,0 +1,15 @@
+{
+  "name": "streak",
+  "version": "0.1.0",
+  "description": "CLI to track daily habit streaks",
+  "bin": {
+    "streak": "./streak.js"
+  },
+  "main": "streak.js",
+  "scripts": {
+    "start": "node streak.js"
+  },
+  "keywords": ["habit", "streak", "tracker", "cli"],
+  "author": "OpenClaw 🦞",
+  "license": "MIT"
+}
